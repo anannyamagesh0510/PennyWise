@@ -117,3 +117,50 @@ SECRET_KEY=your-secret-key
 Replace the placeholder with a securely generated secret key. Never share or commit your actual `.env` file.
 
 ### 6. Initialise
+python -m flask --app main db upgrade
+
+7. Run the application
+
+python main.py
+
+8. Open in your browser
+
+Visit:
+
+http://127.0.0.1:5000
+
+🔐 Security
+
+Passwords are stored as secure hashes.
+
+CSRF protection is enabled for forms.
+
+User authentication is handled using Flask-Login.
+
+Database constraints help maintain data integrity.
+
+Environment variables are used for sensitive configuration.
+
+🚧 Project Status
+
+Currently under development.
+
+Future improvements may include:
+
+Interactive spending analytics and graphs
+
+Monthly financial reports
+
+Budget planning and spending limits
+
+Transaction export functionality
+
+👩‍💻 Developer
+
+Anannya Magesh
+
+B.Tech – Computer Engineering
+
+📄 License
+
+Developed for academic learning and portfolio purposes.
